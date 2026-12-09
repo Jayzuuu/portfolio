@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { assetPath } from "../lib/assetPath";
 
 export default function FlipCard() {
   const [flipped, setFlipped] = useState(false);
@@ -23,7 +24,7 @@ export default function FlipCard() {
           className="absolute h-full w-full overflow-hidden rounded-lg bg-slate-900 shadow-lg"
         >
           <img
-            src="/projects/callingcard/frontpic.png"
+            src={assetPath("projects/callingcard/frontpic.png")}
             alt="Front"
             className="w-full h-full object-cover"
             onError={(e) => (e.target.style.display = "none")}
@@ -36,7 +37,7 @@ export default function FlipCard() {
           className="absolute h-full w-full overflow-hidden rounded-lg bg-slate-900 shadow-lg"
         >
           <img
-            src="/projects/callingcard/backpic.png"
+            src={assetPath("projects/callingcard/backpic.png")}
             alt="Back"
             className="w-full h-full object-cover"
             onError={(e) => (e.target.style.display = "none")}
