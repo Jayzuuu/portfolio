@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/portfolio/',
+  // GitHub Pages serves this repo from /portfolio/; Vercel serves from root.
+  base: process.env.VERCEL ? '/' : '/portfolio/',
   plugins: [react()],
 })
