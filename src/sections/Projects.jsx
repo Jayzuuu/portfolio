@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Filter, X } from "lucide-react";
 import FlipCard from "../components/FlipCard";
 import { fadeUp, stagger, viewport } from "../lib/motion";
+import { assetPath } from "../lib/assetPath";
 
 const filters = ["All", "3D", "Game Dev", "Graphic Design", "App Dev", "Video"];
 
@@ -10,42 +11,42 @@ const projects = [
   {
     title: "The Gula Game",
     desc: "A 3D parkour game where the player steals colorful jellies while escaping obstacles and guards.",
-    image: "/projects/gula/gulaintro.gif",
+    image: assetPath("projects/gula/gulaintro.gif"),
     tags: ["Game Dev", "3D"],
     impact: "Best Capstone and Best Game Project",
   },
   {
     title: "Work Projects 3D Models",
     desc: "Corporate 3D assets for stages, robots, machines, equipment, and product-style showcase presentations.",
-    image: "/projects/workproject3d/workvid.gif",
+    image: assetPath("projects/workproject3d/workvid.gif"),
     tags: ["3D"],
     impact: "Visualization assets for client and internal demos",
   },
   {
     title: "Work Project SketchUp",
     desc: "3D floor layouts with equipment placement and realistic production planning visuals.",
-    image: "/projects/workprojectsketchup/sketchup3d.gif",
+    image: assetPath("projects/workprojectsketchup/sketchup3d.gif"),
     tags: ["3D"],
     impact: "Layout visualization for operational planning",
   },
   {
     title: "The Arya App",
     desc: "A map-based app showcasing local landmarks with details, context, and historical background.",
-    image: "/projects/aryaapp/aryaintro.gif",
+    image: assetPath("projects/aryaapp/aryaintro.gif"),
     tags: ["App Dev"],
     impact: "Interactive local discovery experience",
   },
   {
     title: "PESO Campaign Visuals",
     desc: "Promotional graphic design for employment opportunities and job seeker outreach.",
-    image: "/projects/peso/pesointro.gif",
+    image: assetPath("projects/peso/pesointro.gif"),
     tags: ["Graphic Design"],
     impact: "Social-ready public service materials",
   },
   {
     title: "TESDA World Skills",
     desc: "Graphic design, video editing, banner creation, and digital mapping for the TESDA World Skills event.",
-    image: "/projects/tesdaworldskills/tesdavid.gif",
+    image: assetPath("projects/tesdaworldskills/tesdavid.gif"),
     tags: ["Graphic Design", "Video"],
     impact: "Event graphics and motion support",
   },
