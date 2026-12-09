@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import MagneticButton from "../components/MagneticButton";
 import { fadeUp, scaleIn, stagger } from "../lib/motion";
+import { assetPath } from "../lib/assetPath";
 
 const stats = [
   { value: "10+", label: "clients across 3D, games, animation, visualization" },
@@ -249,7 +250,7 @@ export default function Home() {
               </a>
             </MagneticButton>
             <a
-              href="/resume/CJResume.pdf"
+              href={assetPath("resume/CJResume.pdf")}
               download
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-bold uppercase tracking-[0.12em] text-white transition hover:border-[#f4c76b]/70 hover:bg-white/10 cursor-hover"
             >
