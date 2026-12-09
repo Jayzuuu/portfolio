@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { BriefcaseBusiness, Download, GraduationCap, Trophy } from "lucide-react";
 import MagneticButton from "../components/MagneticButton";
 import { fadeUp, stagger, viewport } from "../lib/motion";
+import { assetPath } from "../lib/assetPath";
 
 const experience = [
   {
@@ -14,7 +15,7 @@ const experience = [
       "Created graphics, digital ads, product photography, and promotional video content.",
       "Built a web-based Workforce Management System to streamline internal operations.",
     ],
-    img: "/images/logocj.png",
+    img: assetPath("images/logocj.png"),
   },
   {
     type: "work",
@@ -26,7 +27,7 @@ const experience = [
       "Handled photography, videography, camera work, and lighting setup for events.",
       "Collaborated with cross-functional teams to deliver multimedia outputs on schedule.",
     ],
-    img: "/images/hyteclog.png",
+    img: assetPath("images/hyteclog.png"),
   },
   {
     type: "work",
@@ -38,7 +39,7 @@ const experience = [
       "Completed 5+ end-to-end projects spanning game development, app builds, and web deployments.",
       "Produced architectural and product visualizations plus AI workflow automation for clients.",
     ],
-    img: "/images/logocj.png",
+    img: assetPath("images/logocj.png"),
   },
   {
     type: "work",
@@ -46,7 +47,7 @@ const experience = [
     company: "PESO - Admin Department",
     duration: "Jun - Nov 2024",
     bullets: ["Created promotional graphics and edited short-form video content for social media campaigns."],
-    img: "/images/logocj.png",
+    img: assetPath("images/logocj.png"),
   },
   {
     type: "education",
@@ -54,7 +55,7 @@ const experience = [
     company: "City College of San Jose del Monte, Bulacan",
     duration: "2021 - 2025",
     bullets: ["Dean's Lister", "Best Capstone & Best Game Project, 2025"],
-    img: "/images/citycollege.jpg",
+    img: assetPath("images/citycollege.jpg"),
   },
 ];
 
@@ -134,7 +135,7 @@ export default function Resume() {
           <motion.div variants={fadeUp}>
           <MagneticButton>
             <a
-              href="/resume/CJResume.pdf"
+              href={assetPath("resume/CJResume.pdf")}
               download
               className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 text-sm font-extrabold uppercase tracking-[0.12em] text-slate-950 shadow-xl shadow-black/30 transition hover:bg-[#f4c76b] cursor-hover"
             >
