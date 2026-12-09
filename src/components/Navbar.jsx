@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Download, Menu, X } from "lucide-react";
+import { assetPath } from "../lib/assetPath";
 
 const links = ["home", "about", "projects", "skills", "resume", "contact"];
 
@@ -50,7 +51,7 @@ export default function Navbar() {
             aria-label="Go to home"
           >
             <img
-              src="/images/logocj.png"
+              src={assetPath("images/logocj.png")}
               alt="Christian Jay Castro logo"
               className="h-10 w-10 shrink-0 rounded-lg border border-white/10 object-cover"
             />
@@ -87,7 +88,7 @@ export default function Navbar() {
 
           <div className="flex items-center gap-2">
             <a
-              href="/resume/CJResume.pdf"
+              href={assetPath("resume/CJResume.pdf")}
               download
               className="hidden items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-xs font-bold uppercase tracking-[0.12em] text-slate-950 transition hover:bg-[#f4c76b] cursor-hover sm:inline-flex"
             >
